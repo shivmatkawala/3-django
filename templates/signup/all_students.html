@@ -1,0 +1,14 @@
+<h1>All Students</h1>
+
+{% for student in students %}
+    <p>
+        {{student.username}}
+        -
+        {{student.email}}
+        -
+        {{student.password}}
+    </p>
+{% empty %}
+    <p>no student found</p>
+
+{% endfor %}
